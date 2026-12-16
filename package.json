@@ -2,6 +2,7 @@
   "name": "newone",
   "version": "0.1.0",
   "description": "repo-health: a zero-dependency CLI that audits a repository's community health files and reports a score.",
+  "license": "MIT",
   "keywords": [
     "repository",
     "audit",
