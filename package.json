@@ -31,7 +31,11 @@
     "README.md",
     "CHANGELOG.md"
   ],
+  "bin": {
+    "repo-health": "bin/repo-health.js"
+  },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "start": "node bin/repo-health.js"
   }
 }
