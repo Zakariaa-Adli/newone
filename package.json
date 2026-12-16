@@ -36,6 +36,8 @@
   },
   "scripts": {
     "test": "node --test",
+    "lint": "node scripts/lint.js",
+    "check": "npm run lint && npm test",
     "start": "node bin/repo-health.js"
   }
 }
