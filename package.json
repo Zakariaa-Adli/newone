@@ -1,0 +1,37 @@
+{
+  "name": "newone",
+  "version": "0.1.0",
+  "description": "repo-health: a zero-dependency CLI that audits a repository's community health files and reports a score.",
+  "keywords": [
+    "repository",
+    "audit",
+    "community-health",
+    "cli",
+    "open-source",
+    "best-practices"
+  ],
+  "homepage": "https://github.com/Zakariaa-Adli/newone#readme",
+  "bugs": {
+    "url": "https://github.com/Zakariaa-Adli/newone/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zakariaa-Adli/newone.git"
+  },
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
