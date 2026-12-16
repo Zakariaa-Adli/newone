@@ -10,6 +10,8 @@
  * absolute path of the repository being audited.
  */
 
+import { summarize } from './score.js';
+
 /** Package version, kept in sync with package.json by the release workflow. */
 export const VERSION = '0.1.0';
 
@@ -49,13 +51,16 @@ export function audit(root, options = {}) {
   const score = results.reduce((sum, result) => sum + result.points, 0);
   const total = results.reduce((sum, result) => sum + result.weight, 0);
 
-  return {
+  return summarize({
     root,
     results,
     score,
     total,
     passed: results.filter((result) => result.ok).length,
     failed: results.filter((result) => !result.ok).length,
-  };
+  });
 }
+
+export { CHECKS } from './checks.js';
+export { GRADES, gradeFor, summarize, meetsThreshold } from './score.js';
 
